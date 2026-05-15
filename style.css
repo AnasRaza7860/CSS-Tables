@@ -1,0 +1,40 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    flex-direction: column;
+}
+table , tr, th,td{
+    border: 2px solid black;
+    border-collapse: collapse;
+} 
+.table{
+      width: 900px;              /* table ki total width */
+      height: 225px; 
+}
+.heading{
+    text-align: center;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    
+}
+.pra{
+    text-align: center;
+    font-weight: bold;
+}
+th{
+    background-color: yellow;
+}
+td{
+    text-align: center;
+    font-weight: bold;
+}
+span{
+    color: rgb(0, 136, 255);
+}
